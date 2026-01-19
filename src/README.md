@@ -52,6 +52,7 @@ dotnet restore
 ### 4. Run the Application
 
 ```bash
+cd src
 dotnet run
 ```
 
@@ -222,6 +223,28 @@ In this case, `title`, `author`, and `publishedDate` remain unchanged.
 DELETE /api/books/{id}
 ```
 
+**Successful Response (`200 OK`):**
+
+```json
+{
+  "success": true,
+  "message": "Book deleted successfully",
+  "data": null,
+  "errors": null
+}
+```
+
+**Not Found (`404 Not Found`):**
+
+```json
+{
+  "success": false,
+  "message": "Book with ID 10 not found",
+  "data": null,
+  "errors": null
+}
+```
+
 ## Testing the API
 
 ### Using Swagger UI
@@ -322,9 +345,8 @@ JWT configuration is stored in `appsettings.json`:
 ## Error Handling
 
 The API returns appropriate HTTP status codes:
-- `200 OK`: Successful GET, PUT requests
+- `200 OK`: Successful GET, PUT, DELETE requests
 - `201 Created`: Successful POST requests
-- `204 No Content`: Successful DELETE requests
 - `400 Bad Request`: Invalid input data
 - `401 Unauthorized`: Missing or invalid JWT token
 - `404 Not Found`: Resource not found
@@ -352,7 +374,7 @@ If you encounter database connection errors:
 
 If authentication fails:
 1. Ensure you're including "Bearer " prefix before the token
-2. Check that the token hasn't expired (default: 24 hours)
+2. Check that the token hasn't expired (default: 20 minutes)
 3. Verify JWT settings in `appsettings.json`
 
 ### Port Conflicts
