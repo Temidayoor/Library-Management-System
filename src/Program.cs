@@ -74,6 +74,14 @@ namespace Library_Management_System
                     Description = "A RESTful API for managing library books with JWT authentication"
                 });
 
+                // Include XML comments so action descriptions appear in Swagger
+                var xmlFile = $"{typeof(Program).Assembly.GetName().Name}.xml";
+                var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
+                if (File.Exists(xmlPath))
+                {
+                    c.IncludeXmlComments(xmlPath);
+                }
+
                 // Add JWT authentication to Swagger
                 c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
                 {

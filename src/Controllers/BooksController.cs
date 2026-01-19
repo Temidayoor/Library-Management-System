@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Library_Management_System.DTOs;
+using Library_Management_System.Helpers;
 using Library_Management_System.Interfaces.Services;
 
 namespace Library_Management_System.Controllers
@@ -18,7 +19,7 @@ namespace Library_Management_System.Controllers
         }
 
         /// <summary>
-        /// Get all books with optional search and pagination
+        /// Retrieve all books
         /// </summary>
         /// <param name="search">Optional search term to filter by title or author</param>
         /// <param name="pageNumber">Page number (default: 1)</param>
@@ -52,53 +53,52 @@ namespace Library_Management_System.Controllers
         }
 
         /// <summary>
-        /// Create a new book
+        /// Add a new book
         /// </summary>
         [HttpPost]
-        public async Task<ActionResult<BookDto>> CreateBook([FromBody] CreateBookDto createBookDto)
+        public async Task<ActionResult<ApiResponse<BookDto>>> CreateBook([FromBody] CreateBookDto createBookDto)
         {
-            if (!ModelState.IsValid)
-            {
-                return BadRequest(ModelState);
-            }
-
             var book = await _bookService.CreateBookAsync(createBookDto);
-            return CreatedAtAction(nameof(GetBookById), new { id = book.Id }, book);
+
+            var response = ApiResponse<BookDto>.SuccessResponse(
+                data: null!,
+                message: "Book created successfully");
+
+            return CreatedAtAction(nameof(GetBookById), new { id = book.Id }, response);
         }
 
         /// <summary>
-        /// Update an existing book
+        /// Update a book's details
         /// </summary>
         [HttpPut("{id}")]
-        public async Task<ActionResult<BookDto>> UpdateBook(int id, [FromBody] UpdateBookDto updateBookDto)
+        public async Task<ActionResult<ApiResponse<BookDto>>> UpdateBook(int id, [FromBody] UpdateBookDto updateBookDto)
         {
-            if (!ModelState.IsValid)
-            {
-                return BadRequest(ModelState);
-            }
-
             var book = await _bookService.UpdateBookAsync(id, updateBookDto);
             if (book == null)
             {
-                return NotFound(new { message = $"Book with ID {id} not found" });
+                var notFoundResponse = ApiResponse<BookDto>.ErrorResponse($"Book with ID {id} not found");
+                return NotFound(notFoundResponse);
             }
 
-            return Ok(book);
+            var response = ApiResponse<BookDto>.SuccessResponse(book, "Book updated successfully");
+            return Ok(response);
         }
 
         /// <summary>
-        /// Delete a book by ID
+        /// Delete a book by its ID
         /// </summary>
         [HttpDelete("{id}")]
-        public async Task<IActionResult> DeleteBook(int id)
+        public async Task<ActionResult<ApiResponse<object>>> DeleteBook(int id)
         {
             var deleted = await _bookService.DeleteBookAsync(id);
             if (!deleted)
             {
-                return NotFound(new { message = $"Book with ID {id} not found" });
+                var notFoundResponse = ApiResponse<object>.ErrorResponse($"Book with ID {id} not found");
+                return NotFound(notFoundResponse);
             }
 
-            return NoContent();
+            var response = ApiResponse<object>.SuccessResponse(null!, "Book deleted successfully");
+            return Ok(response);
         }
     }
 }

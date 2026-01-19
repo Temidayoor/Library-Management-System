@@ -98,10 +98,26 @@ namespace Library_Management_System.Services
             if (book == null)
                 return null;
 
-            book.Title = updateBookDto.Title;
-            book.Author = updateBookDto.Author;
-            book.ISBN = updateBookDto.ISBN;
-            book.PublishedDate = updateBookDto.PublishedDate;
+            // Perform partial update
+            if (!string.IsNullOrWhiteSpace(updateBookDto.Title))
+            {
+                book.Title = updateBookDto.Title;
+            }
+
+            if (!string.IsNullOrWhiteSpace(updateBookDto.Author))
+            {
+                book.Author = updateBookDto.Author;
+            }
+
+            if (!string.IsNullOrWhiteSpace(updateBookDto.ISBN))
+            {
+                book.ISBN = updateBookDto.ISBN;
+            }
+
+            if (updateBookDto.PublishedDate.HasValue)
+            {
+                book.PublishedDate = updateBookDto.PublishedDate.Value;
+            }
 
             var updatedBook = await _bookRepository.UpdateAsync(book);
 

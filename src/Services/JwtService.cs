@@ -14,7 +14,7 @@ namespace Library_Management_System.Services
         private readonly string _secret;
         private readonly string _issuer;
         private readonly string _audience;
-        private readonly int _expirationInHours;
+        private readonly int _expirationInMinutes;
 
         public JwtService(IConfiguration configuration)
         {
@@ -25,7 +25,7 @@ namespace Library_Management_System.Services
                 ?? throw new InvalidOperationException("JWT Issuer is not configured");
             _audience = _configuration["JwtSettings:Audience"] 
                 ?? throw new InvalidOperationException("JWT Audience is not configured");
-            _expirationInHours = int.Parse(_configuration["JwtSettings:ExpirationInHours"] ?? "24");
+            _expirationInMinutes = int.Parse(_configuration["JwtSettings:ExpirationInMinutes"] ?? "20");
         }
 
         public string GenerateToken(int userId, string username)
@@ -43,7 +43,7 @@ namespace Library_Management_System.Services
             var tokenDescriptor = new SecurityTokenDescriptor
             {
                 Subject = new ClaimsIdentity(claims),
-                Expires = DateTime.UtcNow.AddHours(_expirationInHours),
+                Expires = DateTime.UtcNow.AddMinutes(_expirationInMinutes),
                 Issuer = _issuer,
                 Audience = _audience,
                 SigningCredentials = new SigningCredentials(

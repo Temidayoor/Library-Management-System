@@ -3,12 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|c:\\users\\soar\\desktop\\library-management-system\\src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30C76E8F-B299-44E4-BE61-ED18AEC8D5D5}|src\\Library Management System.csproj|solutionrelative:src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,30 +42,107 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Services\\BookService.cs",
+              "RelativeToolTip": "src\\Services\\BookService.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAADgv4gAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:36:23.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\Services\\AuthService.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAgwE4AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:41:32.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "src\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "src\\Controllers\\BooksController.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAowFwAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:36:13.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "src\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "src\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAawCsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:33:23.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Services\\JwtService.cs",
+              "RelativeToolTip": "src\\Services\\JwtService.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAIwB8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:33:23.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Program.cs",
+              "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Program.cs",
+              "RelativeToolTip": "src\\Program.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAQwDwAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T22:11:21.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\appsettings.json",
               "RelativeDocumentMoniker": "src\\appsettings.json",
               "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\appsettings.json",
               "RelativeToolTip": "src\\appsettings.json",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAdAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-01-18T21:23:35.692Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "src\\Controllers\\AuthController.cs",
               "ToolTip": "C:\\Users\\SOAR\\Desktop\\Library-Management-System\\src\\Controllers\\AuthController.cs",
               "RelativeToolTip": "src\\Controllers\\AuthController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACIAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-18T21:23:27.921Z",
               "EditorCaption": ""

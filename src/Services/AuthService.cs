@@ -51,7 +51,7 @@ namespace Library_Management_System.Services
             return new LoginResponseDto
             {
                 Token = token,
-                Expires = DateTime.UtcNow.AddHours(24)
+                Expires = DateTime.UtcNow.AddMinutes(20)
             };
         }
 
@@ -76,7 +76,7 @@ namespace Library_Management_System.Services
             return new LoginResponseDto
             {
                 Token = token,
-                Expires = DateTime.UtcNow.AddHours(24)
+                Expires = DateTime.UtcNow.AddMinutes(20)
             };
         }
     }

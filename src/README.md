@@ -67,6 +67,22 @@ Once the application is running, navigate to:
 
 ## API Endpoints
 
+### Standard API Response Shape
+
+Most endpoints wrap results in a standard envelope:
+
+```json
+{
+  "success": true,
+  "message": "Optional human-readable message",
+  "data": { },
+  "errors": null
+}
+```
+
+- **On success**: `success = true`, `data` contains the payload (or `null` for create actions where only the `Location` header matters).
+- **On failure**: `success = false`, `message` explains the error and `errors` (if present) contains a list of validation or domain-level errors.
+
 ### Authentication Endpoints
 
 #### Register a New User
@@ -162,6 +178,17 @@ Content-Type: application/json
 }
 ```
 
+**Successful Response (`201 Created`):**
+
+```json
+{
+  "success": true,
+  "message": "Book created successfully",
+  "data": null,
+  "errors": null
+}
+```
+
 #### Update a Book
 ```
 PUT /api/books/{id}
@@ -169,11 +196,26 @@ Content-Type: application/json
 
 {
   "title": "Updated Book Title",
-  "author": "Author Name",
+  "author": "Updated Author",
   "isbn": "978-0-1234-5678-9",
   "publishedDate": "2024-01-01T00:00:00"
 }
 ```
+
+> **Note (Partial Updates)**: All fields on the update DTO are optional.  
+> Any property you **omit** (or send as `null`) will keep its existing value in the database.  
+> For example, to update **only the ISBN**:
+
+```json
+PUT /api/books/10
+Content-Type: application/json
+
+{
+  "isbn": "900-1-523-04617-2"
+}
+```
+
+In this case, `title`, `author`, and `publishedDate` remain unchanged.
 
 #### Delete a Book
 ```
@@ -270,7 +312,7 @@ JWT configuration is stored in `appsettings.json`:
     "Secret": "YourSuperSecretKeyForJWTTokenGenerationThatShouldBeAtLeast32CharactersLong",
     "Issuer": "LibraryManagementSystem",
     "Audience": "LibraryManagementSystem",
-    "ExpirationInHours": 24
+    "ExpirationInMinutes": 20
   }
 }
 ```
